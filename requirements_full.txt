@@ -1,0 +1,26 @@
+# Multi-Interval Funding Arbitrage Bot Requirements
+
+# Core dependencies
+hyperliquid-python-sdk>=0.3.0
+python-binance>=1.0.19
+requests>=2.31.0
+
+# Async support
+asyncio-mqtt>=0.16.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Logging and monitoring
+colorlog>=6.7.0
+
+# Optional: Telegram notifications
+python-telegram-bot>=20.0
+
+# Optional: Advanced analytics
+ta-lib>=0.4.28
+scipy>=1.11.0
